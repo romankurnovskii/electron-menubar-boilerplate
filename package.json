@@ -26,6 +26,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@biomejs/biome": "2.5.10",
     "@tailwindcss/postcss": "^4.3.5",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
@@ -58,36 +59,21 @@
     "mac": {
       "target": {
         "target": "default",
-        "arch": [
-          "universal"
-        ]
+        "arch": ["universal"]
       },
       "category": "public.app-category.productivity"
     },
     "extends": null,
-    "files": [
-      "build/**/*",
-      "assets/**/*"
-    ],
+    "files": ["build/**/*", "assets/**/*"],
     "directories": {
       "buildResources": "assets"
     }
   },
   "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
   },
   "lint-staged": {
-    "*.{ts,tsx,js,jsx}": [
-      "biome check --write"
-    ]
+    "*.{ts,tsx,js,jsx}": ["biome check --write"]
   }
 }
