@@ -59,36 +59,21 @@
     "mac": {
       "target": {
         "target": "default",
-        "arch": [
-          "universal"
-        ]
+        "arch": ["universal"]
       },
       "category": "public.app-category.productivity"
     },
     "extends": null,
-    "files": [
-      "build/**/*",
-      "assets/**/*"
-    ],
+    "files": ["build/**/*", "assets/**/*"],
     "directories": {
       "buildResources": "assets"
     }
   },
   "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version", "last 1 safari version"]
   },
   "lint-staged": {
-    "*.{ts,tsx,js,jsx}": [
-      "biome check --write"
-    ]
+    "*.{ts,tsx,js,jsx}": ["biome check --write"]
   }
 }
